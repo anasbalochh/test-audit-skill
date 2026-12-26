@@ -1,0 +1,7 @@
+{
+  "name": "test-audit",
+  "description": "Find tests that cannot catch a bug, and prove it",
+  "version": "1.0.0",
+  "author": { "name": "Muhammad Anas" },
+  "license": "MIT"
+}

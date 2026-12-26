@@ -1,0 +1,14 @@
+{
+  "name": "test-audit-skill",
+  "description": "Test audit skill for coding agents",
+  "owner": {
+    "name": "Muhammad Anas"
+  },
+  "plugins": [
+    {
+      "name": "test-audit",
+      "source": "./",
+      "description": "Find tests that cannot catch a bug, and prove it"
+    }
+  ]
+}
